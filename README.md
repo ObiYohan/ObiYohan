@@ -1,81 +1,9 @@
-# Bonjour👋
+# Bonjour, je suis Johan Auneau 👋
 
 **AI Engineer & Senior Data Engineer** : je conçois des systèmes d'IA de bout en bout, de la donnée au service en production (RAG, LLM, MLOps).
 Fort de mon expérience de Data Engineer (Airflow, GCP, Kubernetes), je me spécialise aujourd'hui dans l'industrialisation de l'IA générative.
 
-[Mon profil LinkedIn](https://www.linkedin.com/in/johan-auneau-60808b276) · [Carte mentale détaillée](carte-mentale.md)
-
-## 🧭 Ma carte mentale
-
-```mermaid
-mindmap
-  root((Johan Auneau<br/>AI Engineer))
-    Projets
-      Formation OpenClassrooms
-        Seattle : prédiction énergie, R² 0,63
-        Home Credit : scoring crédit, coût métier
-        IRM cérébrales : semi-supervisé, AUC 0,95
-        LunarLander : agent RL PPO, score 267
-        Coach d'échecs : agent RAG LangGraph
-        Triage médical : LLM LoRA + DPO
-      Projet personnel
-        Puls-Events : chatbot RAG industrialisé
-      Expérience pro : Senior Data Engineer
-    Compétences
-      Frameworks IA
-        Python ★★★★☆
-        scikit-learn ★★★☆☆
-        PyTorch ★★☆☆☆
-        Hugging Face ★★★★☆
-        LangGraph ★★☆☆☆
-        TensorFlow ★☆☆☆☆
-      LLM et RAG
-        RAG FAISS et Milvus ★★★☆☆
-        Fine-tuning LoRA DPO ★★★☆☆
-        Azure OpenAI ★★☆☆☆
-      MLOps
-        MLflow ★★★★☆
-        DVC ★★☆☆☆
-        GitHub Actions ★★★★☆
-        Evidently ★★★☆☆
-        Airflow ★★★★★
-      Cloud
-        GCP ★★★★★
-        Azure Container Apps ★★★☆☆
-        Vertex AI, SageMaker ★☆☆☆☆
-      Conteneurs
-        Docker Compose ★★★★☆
-        Kubernetes ★★★☆☆
-      Langues
-        Français : natif
-        Anglais : B1
-    Réflexivité
-      Avec du recul
-        Garder l'usage final en tête : ce que les métriques veulent dire compte plus que leur valeur
-        Versionner données et modèles dès le départ
-      Progrès constatés
-        Du notebook au service en production
-      À approfondir
-        Évaluation et monitoring des LLM
-        IA de confiance et AI Act
-      Vision du métier
-        Avant : entraîner le meilleur modèle
-        Aujourd'hui : livrer un système fiable, mesuré et sobre en coûts
-    Soft skills
-      Esprit d'analyse
-      Curiosité et apprentissage continu
-      Vulgarisation
-      Autonomie et adaptation
-      Créativité
-      Rigueur et éthique
-```
-
-<details>
-<summary>Version image de la carte mentale</summary>
-
-![Carte mentale : projets, compétences, réflexivité et soft skills de Johan Auneau](carte-mentale.png)
-
-</details>
+[Mon profil LinkedIn](https://www.linkedin.com/in/johan-auneau-60808b276) · [Ma carte mentale](carte-mentale.md) (projets, compétences, réflexivité et soft skills en détail)
 
 ## 🚀 Projets
 
