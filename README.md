@@ -1,4 +1,4 @@
-# Bonjour, je suis Johan Auneau 👋
+# Bonjour👋
 
 **AI Engineer & Senior Data Engineer** : je conçois des systèmes d'IA de bout en bout, de la donnée au service en production (RAG, LLM, MLOps).
 Fort de mon expérience de Data Engineer (Airflow, GCP, Kubernetes), je me spécialise aujourd'hui dans l'industrialisation de l'IA générative.
